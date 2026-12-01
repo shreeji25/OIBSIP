@@ -5,7 +5,7 @@
 Train and compare Random Forest, SGD and SVC classifiers that predict wine quality from physicochemical properties such as acidity, density and alcohol, while handling class imbalance and recommending the most suitable model.
 
 ## Dataset
-Wine Quality Prediction - Winequality-red.csv
+Wine Quality Prediction - winequality-red.csv
 
 ## Tech stack
 Python, pandas, numpy, scikit-learn (Random Forest, SGD, SVC), seaborn, matplotlib, Jupyter/Colab

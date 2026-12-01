@@ -2,7 +2,7 @@
 **Oasis Infobyte SIP · Data Analytics · Level 1 · Task 3**
 
 ## Objective
-(One or two sentences from the task card.)
+Demonstrate professional data cleaning by transforming a deliberately messy customer dataset into a clean, analysis-ready one. Every decision (missing values, duplicates, formats, outliers, data types) is justified and documented, with a before-vs-after quality comparison.
 
 ## Dataset
 Synthetic messy customer dataset generated in the notebook (`messy_customers.csv` → `cleaned_customers.csv`)

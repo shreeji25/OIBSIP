@@ -24,13 +24,3 @@ Python, pandas, numpy, Jupyter/Colab
 - [x] Before vs. after summary table
 - [x] Cleaned dataset saved to CSV
 
-## Key findings
-- (Finding 1 with a number)
-- (Finding 2 with a number)
-- (Finding 3 with a number)
-
-## Demo video
-(LinkedIn post link)
-
-## Screenshots
-(Add 2–3 chart screenshots here)

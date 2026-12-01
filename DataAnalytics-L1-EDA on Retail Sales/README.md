@@ -24,6 +24,3 @@ Python, pandas, matplotlib, seaborn, Jupyter/Colab
 - [x] Extra visualisation with a non-obvious insight
 - [x] Markdown observations after each chart
 - [x] 3 actionable business recommendations
-
-## Screenshots
-(Add 2–3 chart screenshots here)

@@ -2,7 +2,7 @@
 **Oasis Infobyte SIP · Data Analytics · Level 1 · Task 1**
 
 ## Objective
-(One or two sentences from the task card.)
+Perform a thorough Exploratory Data Analysis on a retail sales dataset to uncover sales patterns, customer behaviour trends and actionable business insights, covering time trends, customer demographics, product performance and correlations.
 
 ## Dataset
 Retail Sales Dataset (Kaggle) – `retail_sales_dataset.csv`

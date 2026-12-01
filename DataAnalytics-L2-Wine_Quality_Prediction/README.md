@@ -2,10 +2,10 @@
 **Oasis Infobyte SIP · Data Analytics · Level 2 · Task 2**
 
 ## Objective
-(One or two sentences from the task card.)
+Train and compare Random Forest, SGD and SVC classifiers that predict wine quality from physicochemical properties such as acidity, density and alcohol, while handling class imbalance and recommending the most suitable model.
 
 ## Dataset
-Wine Quality (UCI / Kaggle)
+Wine Quality Prediction - Winequality-red.csv
 
 ## Tech stack
 Python, pandas, numpy, scikit-learn (Random Forest, SGD, SVC), seaborn, matplotlib, Jupyter/Colab

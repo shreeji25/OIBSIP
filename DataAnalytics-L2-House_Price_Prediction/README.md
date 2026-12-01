@@ -2,7 +2,7 @@
 **Oasis Infobyte SIP · Data Analytics · Level 2 · Task 1**
 
 ## Objective
-(One or two sentences from the task card.)
+Build and evaluate a Linear Regression model that predicts house prices from features such as area, location, rooms and age, covering the full workflow from EDA and encoding through evaluation (MSE, RMSE, R²) and coefficient interpretation.
 
 ## Dataset
 House Prices: Advanced Regression Techniques (Kaggle) – `train.csv`

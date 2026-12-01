@@ -2,10 +2,10 @@
 **Oasis Infobyte SIP · Data Analytics · Level 1 · Task 2**
 
 ## Objective
-(One or two sentences from the task card.)
+Segment an e-commerce company's customers using RFM analysis (Recency, Frequency, Monetary) and K-Means clustering, then profile each segment and recommend a targeted marketing action for it.
 
 ## Dataset
-Online Retail dataset (UCI / Kaggle)
+Online Retail dataset ( Kaggle)
 
 ## Tech stack
 Python, pandas, scikit-learn (KMeans), matplotlib, seaborn, Jupyter/Colab

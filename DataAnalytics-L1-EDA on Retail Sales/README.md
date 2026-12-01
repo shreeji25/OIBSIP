@@ -25,13 +25,5 @@ Python, pandas, matplotlib, seaborn, Jupyter/Colab
 - [x] Markdown observations after each chart
 - [x] 3 actionable business recommendations
 
-## Key findings
-- (Finding 1 with a number)
-- (Finding 2 with a number)
-- (Finding 3 with a number)
-
-## Demo video
-(LinkedIn post link)
-
 ## Screenshots
 (Add 2–3 chart screenshots here)

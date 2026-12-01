@@ -2,7 +2,7 @@
 **Oasis Infobyte SIP · Data Analytics · Level 2 · Task 4**
 
 ## Objective
-(One or two sentences from the task card.)
+Analyse the Google Play Store ecosystem by cleaning real-world app data, exploring categories, ratings, size, installs and pricing, and running VADER sentiment analysis on user reviews to give data-driven insights for a new app developer.
 
 ## Dataset
 Google Play Store Apps (Kaggle): `googleplaystore.csv`, `googleplaystore_user_reviews.csv`
